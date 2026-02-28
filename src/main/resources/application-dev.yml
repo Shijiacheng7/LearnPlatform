@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    username: root
+    password: root
+  data:
+    redis:
+      password:
+
+# OSS配置（核心：AK/Secret/Bucket）
+aliyun:
+  oss:
+    access-key-id: AccessKeyId
+    access-key-secret: AccessKeySecret
+    bucket-name: BucketName
